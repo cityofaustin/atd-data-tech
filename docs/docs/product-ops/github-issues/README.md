@@ -92,7 +92,7 @@ We use the following labels for tasks.&#x20;
 
 Tasks require a single `Service:` label. You can pull up a list of your team's labels by typing an asterisk and then your team name, e.g. entering  `*apps` will pull up all the Apps Team `Service:` labels.
 
-{% include "../../.gitbook/includes/untitled.md" %}
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LzDGg7hKQ_fUjXnzGGx%2Fuploads%2F5Nd3FQDiwGCJXSH1NVI5%2FQuick%20Service%20Label.mp4?alt=media&token=30ac84b1-1ed4-49be-934a-0eeedc1e0314" %}
 
 ### Project and Product - _when applicable_
 
