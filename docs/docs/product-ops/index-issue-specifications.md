@@ -44,17 +44,6 @@ Projects are time-boxed endeavors. They accomplish a singular goal and have a co
 
 To create a project index, use the Project Index template, available as [Markdown](https://github.com/cityofaustin/atd-data-tech/issues/new?template=--+project-index.md) or an [issue form](https://github.com/cityofaustin/atd-data-tech/issues/new?template=--+project-index-form.yml).&#x20;
 
-### Project index issues fields
-
-* **Description** - Begin with a verb and say what you'll do, for whom, and why. Examples:
-  * _Add a warehouse inventory module to Signs & Markings Data Tracker to track inventory in real time, view turnover rates, and give the TPW Finance division visibility into these expenditures_
-  * _Use ArcGIS Hub to build Dash 2.0, a central point to find TPW's authoritative dashboards, maps, and apps all in one place_
-* **DTS Teams** - Builder team(s) _significantly_ involved in the project. Don't use `Product` in addition to the builder teamon, reserve it for _purely_ product projects like software procurement
-* **TPW Divisions** - use `TPW` for apps used department-wide, but also add in the divisions that requested the product or currently managing it
-* **Start date** - approximate date when the project began— let us know if you find a better way to enter old dates than shuffling back through every month in their popup calendar widget! 🫠
-* **End date** - approximate date of project completion—required but always subject to change. 🪷 If the project has outstanding subtasks but they haven't been worked on for a long time, consider closing the issue and removing open subtasks from that parent issue.
-* **Fiscal year** - fiscal year(s) the project is underway
-
 ## Services
 
 [Services on Austinmobility.io](https://austinmobility.io/services) | [Services in the DTS Portfolio](https://github.com/orgs/cityofaustin/projects/27/views/10)
@@ -73,6 +62,27 @@ Services are the ongoing consultation, training, and assistance we provide to im
 Our service listing has been carefully compiled by team leads and the Product Team, so there should be a group discussion before creating a new service index. If the decision is made to define a new&#x20;
 
 DTS service, use the [Service Index Template](https://github.com/cityofaustin/atd-data-tech/issues/new?template=--+service-index.md) to document it in an issue.
+
+## Index issues fields
+
+* **Description** - Concise summary of the product purpose, project intent, or service
+  * **Product description** should identifiy the users and purpose of the application using a non-sentence structure and no period. It should make sense to anyone—a TPW staff person, a Council member, or a prospective DTS intern. Examples:
+    * _Knack app that lets the Office of the City Engineer intake, track, and manage approved concrete and asphalt mixes for city construction, while also managing underpass cleanup work orders and contractor coordination_
+    * _Base map of Austin's complete multimodal transportation infrastructure; provides an authoritative base map to align data production, management, and analysis across the organization_
+  * **Project description** - begins with a verb and include the output (Knack module, software enhancement, ESRI web app, etc.), target users, and intended outcome
+    * _Add a warehouse inventory module to Signs & Markings Data Tracker to track inventory in real time, view turnover rates, and give the TPW Finance division visibility into these expenditures_
+    * _Use ArcGIS Hub to build Dash 2.0, a central point to find TPW's authoritative dashboards, maps, and apps all in one place_
+* **DTS Team** - Builder team responsible for executing a task, maintaining a product, or delivering a service&#x20;
+* **DTS Teams** - Builder team(s) _significantly_ involved in the work (projects, epics)\
+  _&#x44;on't use `Product` in addition to the PM's builder team unless the PM is doing substantial work outside product/project management, e.g. solution consultation, executive communications, collaboration with ATS or external partners, etc._&#x20;
+* **TPW Divisions** - TPW divisions that the work is serving (products, projects, services)\
+  _&#x55;se `TPW` for department-wide products like the Finance Portal and Moped, but also add in the divisions that requested the product or currently managing it_
+* **Start date** - approximate date when the project began  (projects, epics)
+* **End date** - approximate date of project completion—required but always subject to change (projects, epics)\
+  _&#x49;f the project has outstanding subtasks but they haven't been worked on for a long time, consider closing the issue and removing open subtasks from that parent issue._&#x20;
+* **DTS Solution Type** - Knack, Power BI, ArcGIS Online Web App, Custom, or Other (products)
+* **URL**- for application login (products)
+* **Fiscal year** - fiscal year(s) the project is underway (projects)
 
 ## Index Issue Images
 
@@ -109,6 +119,4 @@ The image should be at least 1000px wide, with a 3:2 aspect ratio. [This tool](h
 Use [GitHub-flavored Markdown image syntax](https://github.com/user-attachments/assets/38429baa-ccff-4a21-91db-08375027e5f5) so that the image displays properly on the DTS website. Here's a quick way to replace the default image with an uploaded file:
 
 {% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LzDGg7hKQ_fUjXnzGGx%2Fuploads%2F1ECDQDtshPrC4c4xbSKb%2FAdding%20images%20to%20GitHub%20index%20issues.mp4?alt=media&token=e450595d-ca0a-4b21-818a-60e9107da4cd" %}
-
-{% file src="../.gitbook/assets/Adding images to GitHub index issues.mp4" %}
 
