@@ -1,8 +1,12 @@
 ---
 name: "[Dev] Moped - New Issue"
 about: Create a new Moped issue
-title: ""
-labels: 'Product: Moped, Team: Dev, Workgroup: TPW'
+title: "Begin with a verb and summarize the work to be completed"
+labels: 
+  - "Product: Moped"
+  - "Team: Dev"
+  - "Workgroup: TPW"
+  - "[Service] :x: MISSING"
 assignees: ''
 type: task
 
